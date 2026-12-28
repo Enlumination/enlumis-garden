@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Resources/About Me.md","permalink":"/resources/about-me/","noteIcon":"","updated":"2026-12-28T01:01:51.244-06:00","dg-note-properties":{}}
+{"dg-publish":true,"dg-path":"Resources/About Me.md","permalink":"/resources/about-me/","noteIcon":"","updated":"2026-12-28T01:24:23.683-06:00","dg-note-properties":{}}
 ---
 
 # About Me
@@ -46,4 +46,4 @@ I use AI tools to help write scripts and troubleshoot. I make the decisions, run
 
 - **Email:** [ethan@enlumi.net](mailto:ethan@enlumi.net)
 - [**LinkedIn**](https://www.linkedin.com/in/ethan-colman/)
-- [**Resume**](https://drive.google.com/file/d/1opD1wnKdQsCMv7qPgQ2Jh_5ul51Xr7Wh/view?usp=sharing)
+- [**Resume**](https://drive.google.com/file/d/1hD4TamB_pwNGjcIIMlE6uCELDCfFp3BH/view?usp=sharing)

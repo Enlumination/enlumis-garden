@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Home Page.md","permalink":"/home-page/","tags":["gardenEntry"],"noteIcon":"","updated":"2026-12-28T00:48:18.350-06:00","dg-note-properties":{}}
+{"dg-publish":true,"dg-path":"Home Page.md","permalink":"/home-page/","tags":["gardenEntry"],"noteIcon":"","updated":"2026-12-28T01:24:23.682-06:00","dg-note-properties":{}}
 ---
 
 #  Welcome to Enlumi's Garden
@@ -13,7 +13,7 @@ Hi, I'm **Ethan Colman**. I run the IT for a small business, build servers out o
 - **[[enlumis-garden/Projects/IT Projects\|IT Projects]]:** Real problems I've worked through: what broke, how I found it, and how I fixed it
 - **[[enlumis-garden/Resources/Home Lab Architecture\|Home Lab Architecture]]:** How my home lab is built, and why
 - **[[enlumis-garden/Resources/About Me\|About Me]]:** Background, skills, and education
-- **[Resume](https://drive.google.com/file/d/1opD1wnKdQsCMv7qPgQ2Jh_5ul51Xr7Wh/view?usp=sharing)** and **[LinkedIn](https://www.linkedin.com/in/ethan-colman/)**
+- **[Resume](https://drive.google.com/file/d/1hD4TamB_pwNGjcIIMlE6uCELDCfFp3BH/view?usp=sharing)** and **[LinkedIn](https://www.linkedin.com/in/ethan-colman/)**
 - **Email:** [ethan@enlumi.net](mailto:ethan@enlumi.net)
 
 # At a Glance
@@ -36,5 +36,5 @@ When I'm not studying, working, or tinkering with servers, I'm usually building,
 
 - **Star Wars Legion & Miniatures:**
   - [[enlumis-garden/Showcases/General Grievous\|General Grievous]]
-  - [[enlumis-garden/Showcases/Grievious on Wheelbike\|Grievious on Wheelbike]]
+  - [[enlumis-garden/Showcases/Grievous on Wheelbike\|Grievous on Wheelbike]]
   - [[enlumis-garden/Showcases/Darth Maul\|Darth Maul]]
