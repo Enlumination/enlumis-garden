@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Showcases/Synessa.md","permalink":"/showcases/synessa/","noteIcon":"","updated":"2026-11-04T22:37:44.553-06:00","dg-note-properties":{}}
+{"dg-publish":true,"dg-path":"Showcases/Synessa.md","permalink":"/showcases/synessa/","noteIcon":"","updated":"2026-11-17T07:54:12.000-06:00","dg-note-properties":{}}
 ---
 
 

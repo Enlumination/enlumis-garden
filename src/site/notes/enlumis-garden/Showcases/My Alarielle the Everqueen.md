@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Showcases/My Alarielle the Everqueen.md","permalink":"/showcases/my-alarielle-the-everqueen/","noteIcon":"","updated":"2026-11-04T22:30:05.708-06:00","dg-note-properties":{}}
+{"dg-publish":true,"dg-path":"Showcases/My Alarielle the Everqueen.md","permalink":"/showcases/my-alarielle-the-everqueen/","noteIcon":"","updated":"2026-11-17T07:54:12.000-06:00","dg-note-properties":{}}
 ---
 
 Here is my Alarielle, the Everqueen

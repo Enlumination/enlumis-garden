@@ -1,12 +1,12 @@
 ---
-{"dg-publish":true,"dg-path":"Resources/About Me.md","permalink":"/resources/about-me/","noteIcon":"","updated":"2026-12-28T01:24:23.683-06:00","dg-note-properties":{}}
+{"dg-publish":true,"dg-path":"Resources/About Me.md","permalink":"/resources/about-me/","noteIcon":"","updated":"2026-12-30T01:17:30.000-06:00","dg-note-properties":{}}
 ---
 
 # About Me
 
 Hi, I'm **Ethan Colman** (soon to be Ethan Blackthorne).
 
-I've tinkered with computers for as long as I can remember, and I learn best with my hands on the hardware. These days I run the IT for a small custom apparel shop, where I started out on the embroidery machines. The job is the same either way: narrow down the problem, find the cause, fix it, and write down what I did.
+I've tinkered with computers for as long as I can remember, and I learn best with my hands on the hardware. These days I run the IT for a small custom apparel shop, where I started out on the embroidery machines. The job is the same either way: narrow down the problem, find the cause, fix it, and write down what I did. Hopefully without breaking anything along the way.
 
 I'm looking for a **junior sysadmin or hands-on IT support role** in the Houston area.
 

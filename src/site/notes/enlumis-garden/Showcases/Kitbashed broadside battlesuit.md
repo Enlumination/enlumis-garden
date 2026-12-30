@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Showcases/Kitbashed broadside battlesuit.md","permalink":"/showcases/kitbashed-broadside-battlesuit/","noteIcon":"","updated":"2026-11-04T22:50:56.943-06:00","dg-note-properties":{}}
+{"dg-publish":true,"dg-path":"Showcases/Kitbashed broadside battlesuit.md","permalink":"/showcases/kitbashed-broadside-battlesuit/","noteIcon":"","updated":"2026-11-17T07:54:12.000-06:00","dg-note-properties":{}}
 ---
 
 

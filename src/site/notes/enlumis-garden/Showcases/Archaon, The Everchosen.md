@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Showcases/Archaon, The Everchosen.md","permalink":"/showcases/archaon-the-everchosen/","noteIcon":"","updated":"2026-11-05T06:56:43.163-06:00","dg-note-properties":{}}
+{"dg-publish":true,"dg-path":"Showcases/Archaon, The Everchosen.md","permalink":"/showcases/archaon-the-everchosen/","noteIcon":"","updated":"2026-11-17T07:54:12.000-06:00","dg-note-properties":{}}
 ---
 
 Archaeon pictures coming soon

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Projects/IT Projects.md","permalink":"/projects/it-projects/","noteIcon":"","updated":"2026-12-28T01:12:26.943-06:00","dg-note-properties":{}}
+{"dg-publish":true,"dg-path":"Projects/IT Projects.md","permalink":"/projects/it-projects/","noteIcon":"","updated":"2026-12-28T01:17:27.000-06:00","dg-note-properties":{}}
 ---
 
 # IT Projects

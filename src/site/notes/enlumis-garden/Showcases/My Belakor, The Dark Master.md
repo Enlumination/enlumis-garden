@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Showcases/My Belakor, The Dark Master.md","permalink":"/showcases/my-belakor-the-dark-master/","noteIcon":"","updated":"2026-11-04T23:27:32.194-06:00","dg-note-properties":{}}
+{"dg-publish":true,"dg-path":"Showcases/My Belakor, The Dark Master.md","permalink":"/showcases/my-belakor-the-dark-master/","noteIcon":"","updated":"2026-11-17T07:54:12.000-06:00","dg-note-properties":{}}
 ---
 
 

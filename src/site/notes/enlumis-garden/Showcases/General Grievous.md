@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Showcases/General Grievous.md","permalink":"/showcases/general-grievous/","noteIcon":"","updated":"2026-11-04T22:20:44.902-06:00","dg-note-properties":{}}
+{"dg-publish":true,"dg-path":"Showcases/General Grievous.md","permalink":"/showcases/general-grievous/","noteIcon":"","updated":"2026-11-17T07:54:12.000-06:00","dg-note-properties":{}}
 ---
 
 

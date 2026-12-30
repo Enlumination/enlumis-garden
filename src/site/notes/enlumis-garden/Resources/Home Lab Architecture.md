@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Resources/Home Lab Architecture.md","permalink":"/resources/home-lab-architecture/","noteIcon":"","updated":"2026-12-28T01:11:25.918-06:00","dg-note-properties":{}}
+{"dg-publish":true,"dg-path":"Resources/Home Lab Architecture.md","permalink":"/resources/home-lab-architecture/","noteIcon":"","updated":"2026-12-28T01:17:27.000-06:00","dg-note-properties":{}}
 ---
 
 # Home Lab Architecture

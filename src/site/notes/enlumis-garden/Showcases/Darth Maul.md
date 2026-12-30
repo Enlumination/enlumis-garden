@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Showcases/Darth Maul.md","permalink":"/showcases/darth-maul/","noteIcon":"","updated":"2026-11-04T22:34:44.801-06:00","dg-note-properties":{}}
+{"dg-publish":true,"dg-path":"Showcases/Darth Maul.md","permalink":"/showcases/darth-maul/","noteIcon":"","updated":"2026-11-17T07:54:12.000-06:00","dg-note-properties":{}}
 ---
 
 

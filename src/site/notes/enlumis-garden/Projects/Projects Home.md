@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Projects/Projects Home.md","permalink":"/projects/projects-home/","noteIcon":"","updated":"2026-10-31T08:54:02.026-05:00","dg-note-properties":{}}
+{"dg-publish":true,"dg-path":"Projects/Projects Home.md","permalink":"/projects/projects-home/","noteIcon":"","updated":"2026-11-17T07:54:12.000-06:00","dg-note-properties":{}}
 ---
 
 Here is a list of my current active projects

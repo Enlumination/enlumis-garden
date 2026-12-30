@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Showcases/Shalaxi Hellbane.md","permalink":"/showcases/shalaxi-hellbane/","noteIcon":"","updated":"2026-11-04T22:31:51.377-06:00","dg-note-properties":{}}
+{"dg-publish":true,"dg-path":"Showcases/Shalaxi Hellbane.md","permalink":"/showcases/shalaxi-hellbane/","noteIcon":"","updated":"2026-11-17T07:54:12.000-06:00","dg-note-properties":{}}
 ---
 
 
